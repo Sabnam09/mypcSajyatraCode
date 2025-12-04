@@ -1,0 +1,95 @@
+.review-cont .row{
+    display: flex;
+    justify-content: center;
+}
+.review-cont{
+    background-color: #dddddd;
+}
+.reviewBoxx{
+    background-color: white;
+    padding: 20px 25px;
+    margin: 20px 10px;
+    border-radius: 3px;
+}
+.reviewHed{
+    text-align: center;
+    font-weight: bold;
+}
+.flightPaydetails{
+    margin: 2px 20px;
+}
+.flightPaybtn{
+    display: flex;
+    justify-content: center;
+}
+.flightPaybtn button{
+    width: 100%;
+    background-color: #00b7eb;
+    border: none;
+    margin: 20px;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 7px;
+}
+.flightPayDivhed{
+    border: 1px solid #80808036;
+    border-radius: 7px;
+    padding: 7px 10px;
+    margin-bottom: 8px;
+}
+.flightPayDivhed p{
+    padding: 0px;
+    margin: 0px;    
+}
+.flightPayDivhed div{
+    display: flex;
+    justify-content: space-between;
+}
+.flightPayDivhed3{
+    border-top: 1px solid #80808036;
+    padding-top: 10px;
+    font-weight: bold;
+}
+.flightPayDivhed3 p{
+    color: #00e100;
+    font-weight: bold;
+    font-size: 20px;
+}
+.flightPayDivMain{
+    border: 1px solid #80808036;
+    border-radius: 7px;
+    padding: 6px 10px;
+}
+.flightPayDivMain p{
+    margin: 0px 0px;
+}
+.flightPayDivMainP2 svg,
+.flightPayDivMainP3 svg{
+    font-size: 24px;
+}
+.flightPayDivMainP4,
+.flightPayDivMainP5,
+.flightPayDivMainP6,
+.flightPayDivMainP7,
+.flightPayDivMainP8{
+    color: gray;
+}
+.flightPayDivMainP4 svg,
+.flightPayDivMainP5 svg,
+.flightPayDivMainP6 svg,
+.flightPayDivMainP7 svg,
+.flightPayDivMainP8 svg{
+    font-size: 19px;
+}
+
+/* responsive css */
+@media screen and (max-width: 992px) {
+    .reviewBoxx {
+        background-color: white;
+        padding: 20px 0px;
+        margin: 20px 10px;
+        border-radius: 3px;
+    }
+}
